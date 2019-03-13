@@ -10,6 +10,7 @@ This language comprises three components: an abstract syntax/MetaModel (set of c
 We plan to further extend SoSSec, with a Security Mechanisms Modeling Language and simulation and analysis tools, in order to describe a set of security mechanisms that may prevent one or several security vulnerabilities, and analyse the impact of introducing these mechanisms in preventing some possible security attacks targeting the SoS. 
  
 **References**
+
 (Avizienis, 2004) A. Avizienis, J.-C. Laprie, Randell, B. and C. Landwehr. Basic concepts and taxonomy of dependable and secure computing, Dependable and Secure Computing, IEEE Trans. on, vol.1, no.1, pp.11-33, 2004.
 (El Hachem, 2016) J. El Hachem, Z. Y. Pang, V. Chiprianov, A. Babar and P. Aniorté. Model Driven Software Security Architecture of System-of-Systems, 23rd Asia-Pacific Software Engineering Conference, Hamilton, New Zealand, 2016.
 (El Hachem, 2017) J. El Hachem, T. Al Khalil, V. Chiprianov, A. Babar and P. Aniorté. Model Driven Method to Design and Analyze Secure Architectures of Systems-of-Systems, The International Conference on Engineering of Complex Computer Systems (ICECCS), Fukuoka, Japan, 2017.
