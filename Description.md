@@ -22,7 +22,4 @@ We plan to further extend SoSSec, with a Security Mechanisms Modeling Language a
 
 (Lukasik, 2013) S.J. Lukasik. Vulnerabilities and failures of complex systems. Int. J. Eng. Educ., 19(1):206-212, 2003.
 
-Teammates ( GitHub account ):
-1.	Yi Yang  a1689701@student.adelaide.edu.au
-2.	Shuzhi Zhong  a1750974@student.adelaide.edu.au
 
