@@ -1,5 +1,3 @@
-Project Title: Model Driven Systems-of-Systems Security
-
 ******Description**: ****
 
 **Subject: **
