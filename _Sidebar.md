@@ -1,4 +1,4 @@
-[[Home]]
-[[SoSSec]]
-[[Papyrus]]
-[[JADE]]
+* [[Home]]
+* [[SoSSec]]
+* [[Papyrus]]
+* [[JADE]]
