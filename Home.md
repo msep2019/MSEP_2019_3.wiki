@@ -20,11 +20,19 @@ vulnerabilities (cascading attacks).
 give a visual and more meaningful feedback to the architects.
 ### Abbreviation
 CSs	Constituent  Systems
+
 SoS	Systems-of-Systems
+
 MDE 	Model Driven Engineering
+
 MAS	Muli-Agent Systems
+
 SoSSec  Systems-of-Systems  Security
+
 ADLs	Architectural Description Language
+
 SysMl 	System Modeling Language
+
 DEVS	Discrete  Event  System Specification
+
 JADE 	Java  Agent  DEvelopment  Framework
