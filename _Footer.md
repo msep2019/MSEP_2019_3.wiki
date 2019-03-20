@@ -1,3 +1,1 @@
-[[SoSSec]]
-[[Papyrus]]
-[[JADE]]
+[[SoSSec]] | [[Papyrus]] | [[JADE]]
