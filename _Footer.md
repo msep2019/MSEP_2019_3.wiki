@@ -1,5 +1,3 @@
 [[SoSSec]]
-
 [[Papyrus]]
-
 [[JADE]]
