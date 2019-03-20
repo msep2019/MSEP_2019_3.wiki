@@ -4,7 +4,7 @@
 
 If security were taken into consideration only at the end of the SoS development life-cycle, all posterior modifications and analysis would be very expensive. That is why security has to be taken into account as soon as possible in the design of an SoS (Lukasik, 2013). For this, our team proposed a new modeling language, based on [[SysML]], called [[SoSSec]] (ElHachem, 2017), (ElHachem, 2016), to model, simulate and predict SoS security.
 
-This language comprises three components: an abstract syntax/[[MetaModel]] (set of concepts and relations), a graphical concrete syntax (set of predefined icons) and semantics/meaning (inherited from [[Multi-Agent Systems]] – MAS). SoSSec is used to describe an SoS secure model, which is then simulated using MAS techniques. The software tools related to these components have already been defined, such as the graphical editor as an extension of Papyrus, the code generation/model transformations towards MAS, the [[JADE]] MAS simulation platform and extension. 
+This language comprises three components: an abstract syntax/[[MetaModel]] (set of concepts and relations), a graphical concrete syntax (set of predefined icons) and semantics/meaning (inherited from [[Multi-Agent Systems]] – MAS). SoSSec is used to describe an SoS secure model, which is then simulated using MAS techniques. The software tools related to these components have already been defined, such as the graphical editor as an extension of [[Papyrus]], the code generation/model transformations towards MAS, the [[JADE]] MAS simulation platform and extension. 
 
 In addition, the SoSSec method offers a custom log file issued from the execution/simulation of the secure SoS architecture and capturing and revealing the information needed to predict and analyze the possible cascades of triggered vulnerabilities (sequences of vulnerabilities triggered and connected through the [[Constituent System]] (CS) interactions, in consequence of one or many successful matching and validated pre-conditions).
 
@@ -16,5 +16,5 @@ Your expected contributions are the following:
 MAS simulation results (log files). This module may be based on data analysis to
 automatically track-back vulnerabilities, in order to identify the sequences of
 vulnerabilities (cascading attacks).
-2. You will work on integrating this feedback in the SoSSec [[modeling tool]] [[Papyrus]], in order to
+2. You will work on integrating this feedback in the SoSSec [[modeling tool]], in order to
 give a visual and more meaningful feedback to the architects.
