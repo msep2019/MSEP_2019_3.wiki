@@ -18,3 +18,13 @@ automatically track-back vulnerabilities, in order to identify the sequences of
 vulnerabilities (cascading attacks).
 2. You will work on integrating this feedback in the SoSSec [[modeling tool]], in order to
 give a visual and more meaningful feedback to the architects.
+### Abbreviation
+CSs	Constituent  Systems
+SoS	Systems-of-Systems
+MDE 	Model Driven Engineering
+MAS	Muli-Agent Systems
+SoSSec  Systems-of-Systems  Security
+ADLs	Architectural Description Language
+SysMl 	System Modeling Language
+DEVS	Discrete  Event  System Specification
+JADE 	Java  Agent  DEvelopment  Framework
