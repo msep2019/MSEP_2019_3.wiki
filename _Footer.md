@@ -1,1 +1,1 @@
-[[SoSSec]] | [[Papyrus]] | [[JADE]]
+[[Home]] | [[SoSSec]] | [[JADE]] | [[Papyrus]]
