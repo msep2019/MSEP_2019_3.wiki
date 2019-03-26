@@ -1,5 +1,5 @@
 [[Home]]  
-[[SoSSec]]
+[[SoSSec]]  
 [[Text mining]]  
 [[JADE]]  
 [[Papyrus]]  
