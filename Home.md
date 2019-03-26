@@ -2,8 +2,8 @@
 Log files analysis and automatic visual feedback generation
 [[Project proppsal]]
 
-# Log files analysis
+## Log files analysis
 [[Text mining]]
 
-# Automatic visual feedback generation
+## Automatic visual feedback generation
 
