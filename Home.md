@@ -1,4 +1,5 @@
 # Model Driven Systems-of-Systems Security
+[[Project proppsal]]
 
 [[Systems-of-Systems]] (SoS) are large-scale concurrent and distributed systems composed of complex systems (Jamshidi, 2008), e.g. Internet of things, smart grids, smart cities, transportation systems. In recent years, there is a growing interest in SoS, their architecture and specially their security. However, SoS differentiating characteristics, such as emergent behavior and managerial and operational independence of its constituents, may introduce specific issues that makes them exposed to severe security attacks.
 
