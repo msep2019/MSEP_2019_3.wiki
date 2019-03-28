@@ -2,5 +2,5 @@
 * https://en.wikipedia.org/wiki/General_Architecture_for_Text_Engineering  
 * [GATE an architecture for development of robust HTL applications](https://www.aclweb.org/anthology/P/P02/P02-1022.pdf)
 * [[GATE Embedded]]
-* [GATE examples](https://gate.ac.uk/wiki/code-repository/)
+* [GATE examples](https://gate.ac.uk/wiki/code-repository/)  
 https://gate.ac.uk/wiki/code-repository/javadoc/src-html/andrewgolightly/nlp/gate/TotalGoldfishCount.html
