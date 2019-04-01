@@ -1,2 +1,2 @@
 * [[Log file structure]]
-* [[Data extraction pseudo-code]]
+* [[Data extraction pseudocode]]
