@@ -17,9 +17,7 @@ while EOF
             next line;
         endwhile;
 
-        if line contains with "-- Vulnerabilities --"
-            continue while;
-        else
+        while line !contains "-- Vulnerabilities --"
             if line starts with "INFO  src.sec.Vulnerability"
                 while line !contains "SECURITY ISSUE"
                     if line contains "Security Breached on"
@@ -34,10 +32,12 @@ while EOF
                         get preCondition from the line
                         add preCondition to objAffectedOperation.preConditionsList;
                     endif;
+                    next line;
                 endwhile;
             endif;
-        endif;
-        
+            next line;
+        endwhile;
+        continue while;
     endif;
     next line;
 endwhile;
