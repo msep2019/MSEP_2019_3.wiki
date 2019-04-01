@@ -5,7 +5,7 @@ Log files analysis and automatic visual feedback generation
 ## Log files analysis
 [[Text mining]]  
 [[Information Extraction]]  
-[[Log file structure]]
+[[Log file analysis]]
 
 ## Automatic visual feedback generation
 
