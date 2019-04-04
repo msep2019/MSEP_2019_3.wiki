@@ -31,3 +31,14 @@
   * **Name of agents:** `BMS`
   * **Post-condition**: `AccessPasswordInformation`
   * **Affected behaviour/operation**: `automaticControlHVAC`
+
+Message exchange between 2 agents to launch the next operation.
+```
+ContentMessage: Message -- manageEnergyMessage
+-- Vulnerabilities --
+	Vulnerability manageEnergy-Vul-WeakAuthentication (isTrigged: true)
+```
+
+The first condition 'WeakAuthentication' is true by default.
+
+'Security Breached on' is an important keyword.
