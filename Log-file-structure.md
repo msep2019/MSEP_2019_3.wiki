@@ -30,4 +30,4 @@
 
   * **Name of agents:** `BMS`
   * **Post-condition**: `AccessPasswordInformation`
-  * **Affected behaviour/operation** `automaticControlHVAC`
+  * **Affected behaviour/operation**: `automaticControlHVAC`
