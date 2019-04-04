@@ -6,7 +6,7 @@
     Vulnerability manageEnergy-Vul-WeakAuthentication (isTrigged: true)
     ```
 
-   **Agent name:** `manageEnergy`  
+   **Agent behaviour/operation:** `manageEnergy`  
    **Vulnerability type:** `WeakAuthentication`  
 
 * Next sections will describe the vulnerability and its relationship with other Agents.
