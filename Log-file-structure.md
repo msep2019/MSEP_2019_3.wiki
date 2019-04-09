@@ -39,7 +39,7 @@ ContentMessage: Message -- manageEnergyMessage
 	Vulnerability manageEnergy-Vul-WeakAuthentication (isTrigged: true)
 ```
 
-**NOTE**
+**NOTE**  
 The first condition 'WeakAuthentication' is true by default.
 
 'Security Breached on' is an important keyword.
