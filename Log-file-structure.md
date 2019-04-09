@@ -45,10 +45,10 @@ Next sections will describe the vulnerability and its relationship with other be
     ^^^^^^^^^^^^
     SECURITY ISSUE
   ```
-
   * **Name of agents:** `BMS`
-  * **Post-condition**: `AccessPasswordInformation`
-  * **Affected behaviour/operation**: `automaticControlHVAC`
 
-**NOTE**  
-'Security Breached on' is an important keyword.
+  The line contains `Security Breached on` is important. Because it provides  
+  * **Vulnerability**: `DirectoryTraversal`
+  * **Pre-condition**: `AccessPasswordInformation`
+  * **Post-condition of previous operation**: `AccessPasswordInformation` of `automaticControlHVAC`
+
