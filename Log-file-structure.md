@@ -1,15 +1,33 @@
-* Start with `-- Vulnerabilities --`
+The first condition 'WeakAuthentication' is true by default.
 
-* Next lines start with `Vulnerability` provides the Operation name and Vulnerability type 
+Line content `ContentMessage: Message` provides message exchange between 2 agents to launch the next operation.
+
+```
+00:56:02.825 [BMS] INFO  src.generated.behaviours.automaticControlHVAC - Extends: [class jade.core.behaviours.CyclicBehaviour, class jade.core.behaviours.SimpleBehaviour, class jade.core.behaviours.Behaviour, class java.lang.Object] -- Implements: [interface jade.util.leap.Serializable, interface java.io.Serializable] -- ContentMessage: Message -- manageEnergyMessage
+```
+Receiver: `automaticControlHVAC`  
+Sender: `manageEnergy` extracted from `manageEnergyMessage`  
+
+**Message content** 
+
+    -- Vulnerabilities --
+    Vulnerability manageEnergy-Vul-WeakAuthentication (isTrigged: true)
+    
+ 
+  * Start with `-- Vulnerabilities --`
+
+  * Next lines start with `Vulnerability` provides the Operation name and Vulnerability type 
  
     ```
     Vulnerability manageEnergy-Vul-WeakAuthentication (isTrigged: true)
     ```
 
-   **Agent behaviour/operation:** `manageEnergy`  
-   **Vulnerability type:** `WeakAuthentication`  
+     **Agent behaviour/operation:** `manageEnergy`  
+     **Vulnerability type:** `WeakAuthentication`  
 
-* Next sections will describe the vulnerability and its relationship with other Agents.
+***
+
+Next sections will describe the vulnerability and its relationship with other behaviours/operations.
   These sections 
   * start with `INFO  src.sec.Vulnerability` 
   * end with `SECURITY ISSUE`   
@@ -32,14 +50,5 @@
   * **Post-condition**: `AccessPasswordInformation`
   * **Affected behaviour/operation**: `automaticControlHVAC`
 
-Message exchange between 2 agents to launch the next operation.
-```
-ContentMessage: Message -- manageEnergyMessage
--- Vulnerabilities --
-	Vulnerability manageEnergy-Vul-WeakAuthentication (isTrigged: true)
-```
-
 **NOTE**  
-The first condition 'WeakAuthentication' is true by default.
-
 'Security Breached on' is an important keyword.
