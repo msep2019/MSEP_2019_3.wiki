@@ -5,8 +5,8 @@ Line content `ContentMessage: Message` provides message exchange between 2 agent
 ```
 00:56:02.825 [BMS] INFO  src.generated.behaviours.automaticControlHVAC - Extends: [class jade.core.behaviours.CyclicBehaviour, class jade.core.behaviours.SimpleBehaviour, class jade.core.behaviours.Behaviour, class java.lang.Object] -- Implements: [interface jade.util.leap.Serializable, interface java.io.Serializable] -- ContentMessage: Message -- manageEnergyMessage
 ```
-Receiver: `automaticControlHVAC`  
-Sender: `manageEnergy` extracted from `manageEnergyMessage`  
+Receiver Operation: `automaticControlHVAC`  
+Sender Operation: `manageEnergy` extracted from `manageEnergyMessage`  
 
 **Message content** 
 
