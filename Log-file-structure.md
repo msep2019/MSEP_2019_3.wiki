@@ -49,7 +49,7 @@ Next sections will describe the vulnerability and its relationship with other be
   * **Name of agents:** `BMS`
 
   The line contains `Security Breached on` is important. Because it provides  
-  * **Vulnerability**: `DirectoryTraversal`
+  * **Trigger Vulnerability**: `DirectoryTraversal`
   * **Pre-condition**: `AccessPasswordInformation`
   * **Post-condition of previous operation**: `AccessPasswordInformation` of `automaticControlHVAC`
 
