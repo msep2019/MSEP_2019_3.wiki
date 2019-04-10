@@ -7,6 +7,7 @@ Line content `ContentMessage: Message` provides message exchange between 2 agent
 ```
 Receiver Operation: `automaticControlHVAC`  
 Sender Operation: `manageEnergy` extracted from `manageEnergyMessage`  
+Exchange message: `manageEnergyMessage`  
 
 **Message content** 
 
@@ -53,4 +54,6 @@ Next sections will describe the vulnerability and its relationship with other be
   * **Post-condition of previous operation**: `AccessPasswordInformation` of `automaticControlHVAC`
 
 NOTE:  
-Need to identify the agent of sender behaviour.
+Need to identify the agent of sender behaviour.  
+Implements: [interface jade.util.leap.Serializable, interface java.io.Serializable] -- Receive Message from: ( agent-identifier :name SmartGrid@10.0.2.15:1099/JADE  :addresses (sequence http://dev-PC:51414/acc ))
+00:56:02.825 [BMS] INFO  src.generated.behaviours.automaticControlHVAC - Extends: [class jade.core.behaviours.CyclicBehaviour, class jade.core.behaviours.SimpleBehaviour, class jade.core.behaviours.Behaviour, class java.lang.Object] --
