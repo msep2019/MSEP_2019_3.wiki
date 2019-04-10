@@ -52,3 +52,5 @@ Next sections will describe the vulnerability and its relationship with other be
   * **Pre-condition**: `AccessPasswordInformation`
   * **Post-condition of previous operation**: `AccessPasswordInformation` of `automaticControlHVAC`
 
+NOTE:  
+Need to identify the agent of sender behaviour.
