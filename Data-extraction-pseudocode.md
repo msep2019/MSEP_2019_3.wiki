@@ -1,44 +1,28 @@
+This is the pseudocode based on the log file structure. The algorithm is travelling to each line to extract the information.
+
 ```
-new operationList;
 while EOF
-    if line contains "-- Vulnerabilities --"
-        while line start with "Vulnerability"
-            get operation name form line;
-            
-            if operation is in operationList
-                get objOperation in operationList;
-            else
-                new objOperation and add to operationList;
-            endif;
+    if line contains "ContentMessage: Message"
+        get operation.name;
+        get operation.previousOperation;
 
-            get postCondition form line;
-            add postCondition to objOperation.postConditionsList;            
+        nextline;
+        if line contains "-- Vulnerabilities --"
+            nextline;
+            while line start with "Vulnerability"
+	            get operation.previousOperation.vulnerability;
 
-            next line;
-        endwhile;
-
-        while line !contains "-- Vulnerabilities --"
-            if line starts with "INFO  src.sec.Vulnerability"
-                while line !contains "SECURITY ISSUE"
-                    if line contains "Security Breached on"
-                        get affected operation name
-
-                        if affected operation is in operationList
-                            get objAffectedOperation in operationList;
-                        else
-                            new objAffectedOperation and add to operationList;
-                        endif;
-
-                        get preCondition from the line
-                        add preCondition to objAffectedOperation.preConditionsList;
-                    endif;
-                    next line;
-                endwhile;
-            endif;
-            next line;
-        endwhile;
-        continue while;
+	            next line;
+	        endwhile;
+        endif;
     endif;
+
+    if line contains "Security Breached on"
+    	get operation.vulnerability;
+    	get operation.vulnerability.preCondition;
+    	get operation.previousOperation.vulnerability.postCondition;
+    endif;
+        
     next line;
 endwhile;
 ```
